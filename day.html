@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Day 1 - Tokyo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Decorative Petals -->
+  <div class="petal petal-1"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+  <div class="petal petal-2"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+  <div class="petal petal-3"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+  <div class="petal petal-4"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+  <div class="petal petal-5"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+
+  <div class="phone-frame">
+    <!-- Header -->
+    <div class="header">
+      <a href="index.html" class="header-back">←</a>
+      <div class="header-title">Day 1 - Tokyo</div>
+      <div class="header-subtitle">Sat, March 15</div>
+      <!-- TODO: Replace with full menu for Bookings, Notes, Settings -->
+      <a href="settings.html" class="header-menu" style="right: 16px; top: 20px; transform: none;">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="10" cy="4" r="2" fill="currentColor"/>
+          <circle cx="10" cy="10" r="2" fill="currentColor"/>
+          <circle cx="10" cy="16" r="2" fill="currentColor"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Weather Banner (Live) -->
+    <div class="weather-banner">
+      <span class="weather-icon" id="weather-banner-icon">🌸</span>
+      <span id="weather-banner-text">Loading...</span>
+    </div>
+
+    <!-- Bento Itinerary Cards -->
+    <div class="content">
+      <!-- Flight Arrival -->
+      <div class="bento-itinerary-card">
+        <div class="card-left">
+          <div class="time-hanko" data-time="2026-03-15T09:00:00">
+            <span>09:00</span>
+            <span class="relative-time"></span>
+          </div>
+          <div class="transport-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12l9-9 9 9-9 3-9-3z" />
+              <path d="M12 3v18l-5-6" />
+              <path d="M12 15l5-6" />
+            </svg>
+          </div>
+        </div>
+        <div class="card-center">
+          <h3>Arrive Narita (NH203)</h3>
+          <p>Terminal 1, Gate 23</p>
+        </div>
+        <div class="action-stack">
+          <a href="https://www.google.com/maps/search/?api=1&query=Narita+Airport+Terminal+1" target="_blank" class="icon-point navigate-point" title="Navigate">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+              <path d="M4 7h16M4 11h16M7 7v13M17 7v13M2 7c2-1 4-1 6-1s4 0 6 1 4 1 6 0"/>
+            </svg>
+          </a>
+          <a href="booking-detail.html" class="icon-point booking-point" title="Booking">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#454B50" stroke-width="2">
+              <path d="M7 8l5-5 5 5v11a2 2 0 01-2 2H9a2 2 0 01-2-2V8z"/>
+              <path d="M11 13h2M12 12v2" stroke-opacity="0.6"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Train -->
+      <div class="bento-itinerary-card">
+        <div class="card-left">
+          <div class="time-hanko" data-time="2026-03-15T11:30:00">
+            <span>11:30</span>
+            <span class="relative-time"></span>
+          </div>
+          <div class="transport-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 5h10l2 8H5l2-8zM4 13h16v5c0 1.1-.9 2-2 2H6c-1.1 0-2-.9-2-2v-5z" />
+              <path d="M9 16h6" />
+              <path d="M2 21h20" />
+            </svg>
+          </div>
+        </div>
+        <div class="card-center">
+          <h3>Train to Shinjuku</h3>
+          <p>Narita Express, Car 5</p>
+        </div>
+        <div class="action-stack">
+          <a href="https://www.google.com/maps/search/?api=1&query=Shinjuku+Station+Tokyo" target="_blank" class="icon-point navigate-point" title="Navigate">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+              <path d="M4 7h16M4 11h16M7 7v13M17 7v13M2 7c2-1 4-1 6-1s4 0 6 1 4 1 6 0"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hotel Check-in -->
+      <div class="bento-itinerary-card">
+        <div class="card-left">
+          <div class="time-hanko" data-time="2026-03-15T14:00:00">
+            <span>14:00</span>
+            <span class="relative-time"></span>
+          </div>
+          <div class="transport-icon">
+            <span style="font-size: 24px;">🏨</span>
+          </div>
+        </div>
+        <div class="card-center">
+          <h3>Check-in Hotel Gracery</h3>
+          <p>Shinjuku, Room 1205</p>
+          <p style="font-size: 11px; color: #849673;">Conf: HG-28491</p>
+        </div>
+        <div class="action-stack">
+          <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Gracery+Shinjuku+Tokyo" target="_blank" class="icon-point navigate-point" title="Navigate">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+              <path d="M4 7h16M4 11h16M7 7v13M17 7v13M2 7c2-1 4-1 6-1s4 0 6 1 4 1 6 0"/>
+            </svg>
+          </a>
+          <a href="booking-detail.html" class="icon-point booking-point" title="Booking">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#454B50" stroke-width="2">
+              <path d="M7 8l5-5 5 5v11a2 2 0 01-2 2H9a2 2 0 01-2-2V8z"/>
+              <path d="M11 13h2M12 12v2" stroke-opacity="0.6"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Dinner -->
+      <div class="bento-itinerary-card">
+        <div class="card-left">
+          <div class="time-hanko" data-time="2026-03-15T18:00:00">
+            <span>18:00</span>
+            <span class="relative-time"></span>
+          </div>
+          <div class="transport-icon">
+            <span style="font-size: 24px;">🍜</span>
+          </div>
+        </div>
+        <div class="card-center">
+          <h3>Dinner - Ichiran Ramen</h3>
+          <p>Shinjuku branch</p>
+          <div class="card-note">💡 Get tickets from vending machine first</div>
+        </div>
+        <div class="action-stack">
+          <a href="https://www.google.com/maps/search/?api=1&query=Ichiran+Ramen+Shinjuku+Tokyo" target="_blank" class="icon-point navigate-point" title="Navigate">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+              <path d="M4 7h16M4 11h16M7 7v13M17 7v13M2 7c2-1 4-1 6-1s4 0 6 1 4 1 6 0"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add Activity Button -->
+    <div style="padding: 0 16px 100px;">
+      <a href="add-activity.html" class="add-button">+ Add Activity</a>
+    </div>
+
+    <!-- Bottom Nav - 3 Items -->
+    <nav class="bottom-nav">
+      <!-- Pagoda Icon - Schedule/Itinerary -->
+      <a href="index.html" class="nav-item active">
+        <span class="nav-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2v3M5 8h14M4 12h16M2 17h20M6 5l1 3M18 5l-1 3M7 8l1 4M17 8l-1 4M8 12l1 5M16 12l-1 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        Schedule
+      </a>
+
+      <!-- Sakura Hanko Button - Center, Larger -->
+      <a href="add-activity.html" class="nav-hanko">
+        <span class="nav-icon">
+          <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- 5-petal sakura flower -->
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(0 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(72 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(144 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(216 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(288 50 50)"/>
+            <!-- Center -->
+            <circle cx="50" cy="50" r="8" fill="#FFB7C5"/>
+          </svg>
+        </span>
+        Add
+      </a>
+
+      <!-- Note Icon -->
+      <a href="notes.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        Note
+      </a>
+    </nav>
+  </div>
+
+  <!-- Shared Weather Script -->
+  <script src="weather.js"></script>
+</body>
+</html>

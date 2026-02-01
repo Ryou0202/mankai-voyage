@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#F5C8CD">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Japan Trip">
+  <title>Japan Trip 2026</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Decorative Petals -->
+  <div class="petal petal-1"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+  <div class="petal petal-2"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+  <div class="petal petal-3"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+  <div class="petal petal-4"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+  <div class="petal petal-5"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+
+  <div class="phone-frame">
+    <!-- Header -->
+    <div class="header">
+      <div class="header-title">JAPAN TRIP 2026</div>
+      <div class="header-subtitle">March 15-25 (10 days)</div>
+      <!-- TODO: Replace with full menu for Bookings, Notes, Settings -->
+      <a href="settings.html" class="header-menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="10" cy="4" r="2" fill="currentColor"/>
+          <circle cx="10" cy="10" r="2" fill="currentColor"/>
+          <circle cx="10" cy="16" r="2" fill="currentColor"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Toggle Tabs -->
+    <div class="toggle-tabs">
+      <a href="index.html" class="toggle-tab active">View by Day</a>
+      <a href="city.html" class="toggle-tab">View by City</a>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+      <!-- Greeting Card -->
+      <div class="greeting-card">
+        <div class="greeting-text">Good Morning. The blossoms are in full bloom today.</div>
+      </div>
+
+      <!-- Bento Row -->
+      <div class="bento-row">
+        <!-- Now Activity Card -->
+        <div class="now-card">
+          <div class="now-label">NOW</div>
+          <div class="now-activity">Senso-ji Temple</div>
+          <div class="now-time">9:00 AM - 11:00 AM</div>
+        </div>
+
+        <!-- Petal Fall Velocity Widget -->
+        <div class="petal-widget" id="petal-widget">
+          <span class="petal-label">PETAL FALL</span>
+          <div class="gauge-container">
+            <div class="gauge-arc-base"></div>
+            <div class="gauge-arc-progress" id="gauge-progress"></div>
+            <div class="gauge-petal" id="gauge-petal">🌸</div>
+          </div>
+          <div class="petal-temp" id="weather-temp">--°C</div>
+          <div class="petal-status" id="weather-status">Loading...</div>
+        </div>
+      </div>
+
+      <a href="day.html" class="day-card">
+        <div class="day-card-left">
+          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
+          <div>
+            <div class="day-card-title">Day 1 - Tokyo</div>
+            <div class="day-card-subtitle">Sat, March 15</div>
+          </div>
+        </div>
+        <span class="day-card-count">4 items</span>
+      </a>
+
+      <a href="day.html" class="day-card">
+        <div class="day-card-left">
+          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
+          <div>
+            <div class="day-card-title">Day 2 - Tokyo</div>
+            <div class="day-card-subtitle">Sun, March 16</div>
+          </div>
+        </div>
+        <span class="day-card-count">5 items</span>
+      </a>
+
+      <a href="day.html" class="day-card">
+        <div class="day-card-left">
+          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
+          <div>
+            <div class="day-card-title">Day 3 - Tokyo</div>
+            <div class="day-card-subtitle">Mon, March 17</div>
+          </div>
+        </div>
+        <span class="day-card-count">4 items</span>
+      </a>
+
+      <a href="day.html" class="day-card">
+        <div class="day-card-left">
+          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
+          <div>
+            <div class="day-card-title">Day 4 - Kyoto</div>
+            <div class="day-card-subtitle">Tue, March 18</div>
+          </div>
+        </div>
+        <span class="day-card-count">5 items</span>
+      </a>
+
+      <a href="day.html" class="day-card">
+        <div class="day-card-left">
+          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
+          <div>
+            <div class="day-card-title">Day 5 - Kyoto</div>
+            <div class="day-card-subtitle">Wed, March 19</div>
+          </div>
+        </div>
+        <span class="day-card-count">6 items</span>
+      </a>
+
+      <a href="day.html" class="day-card">
+        <div class="day-card-left">
+          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
+          <div>
+            <div class="day-card-title">Day 6 - Osaka</div>
+            <div class="day-card-subtitle">Thu, March 20</div>
+          </div>
+        </div>
+        <span class="day-card-count">4 items</span>
+      </a>
+
+      <a href="day.html" class="day-card">
+        <div class="day-card-left">
+          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
+          <div>
+            <div class="day-card-title">Day 7 - Osaka</div>
+            <div class="day-card-subtitle">Fri, March 21</div>
+          </div>
+        </div>
+        <span class="day-card-count">3 items</span>
+      </a>
+
+      <a href="day.html" class="day-card">
+        <div class="day-card-left">
+          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
+          <div>
+            <div class="day-card-title">Day 8 - Hakone</div>
+            <div class="day-card-subtitle">Sat, March 22</div>
+          </div>
+        </div>
+        <span class="day-card-count">4 items</span>
+      </a>
+
+      <a href="day.html" class="day-card">
+        <div class="day-card-left">
+          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
+          <div>
+            <div class="day-card-title">Day 9 - Hakone</div>
+            <div class="day-card-subtitle">Sun, March 23</div>
+          </div>
+        </div>
+        <span class="day-card-count">3 items</span>
+      </a>
+
+      <a href="day.html" class="day-card">
+        <div class="day-card-left">
+          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
+          <div>
+            <div class="day-card-title">Day 10 - Tokyo → Home</div>
+            <div class="day-card-subtitle">Mon, March 24</div>
+          </div>
+        </div>
+        <span class="day-card-count">2 items</span>
+      </a>
+    </div>
+
+    <!-- Bottom Nav - 3 Items -->
+    <nav class="bottom-nav">
+      <!-- Pagoda Icon - Schedule/Itinerary -->
+      <a href="index.html" class="nav-item active">
+        <span class="nav-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2v3M5 8h14M4 12h16M2 17h20M6 5l1 3M18 5l-1 3M7 8l1 4M17 8l-1 4M8 12l1 5M16 12l-1 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        Schedule
+      </a>
+
+      <!-- Sakura Hanko Button - Center, Larger -->
+      <a href="add-activity.html" class="nav-hanko">
+        <span class="nav-icon">
+          <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- 5-petal sakura flower -->
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(0 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(72 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(144 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(216 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(288 50 50)"/>
+            <!-- Center -->
+            <circle cx="50" cy="50" r="8" fill="#FFB7C5"/>
+          </svg>
+        </span>
+        Add
+      </a>
+
+      <!-- Note Icon -->
+      <a href="notes.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        Note
+      </a>
+    </nav>
+  </div>
+
+  <!-- Shared Weather Script -->
+  <script src="weather.js"></script>
+
+  <!-- Service Worker Registration -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js')
+        .then(reg => console.log('SW registered'))
+        .catch(err => console.log('SW registration failed'));
+    }
+  </script>
+</body>
+</html>

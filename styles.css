@@ -1,0 +1,1424 @@
+/* Google Fonts import */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ==============================================
+   MODERN SAKURA DESIGN SYSTEM - CSS Variables
+   ============================================== */
+:root {
+  --bg-color: #EBE7DE;        /* Warm washi-paper background */
+  --card-bg: #F9F7F2;         /* Off-white bento cards */
+  --accent-pink: #F5C8CD;     /* Soft sakura pink */
+  --button-green: #849673;    /* Navigate/CTA buttons */
+  --slate-dark: #454B50;      /* Dark widgets */
+  --text-primary: #1A1A1A;    /* Sumi ink black */
+  --text-muted: #6B6B6B;
+
+  --radius-lg: 20px;
+  --radius-sm: 12px;
+  --font-serif: 'Shippori Mincho', serif;
+  --font-sans: 'Inter', sans-serif;
+
+  /* Legacy variables for compatibility */
+  --font-heading: var(--font-serif);
+  --font-body: var(--font-sans);
+  --letter-spacing: 0.5px;
+  --transition-elegant: transform 0.3s ease, box-shadow 0.3s ease;
+  --transition-fast: all 0.2s ease;
+  --border-subtle: rgba(0, 0, 0, 0.03);
+  --shadow-soft: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+body {
+  font-family: var(--font-sans);
+  letter-spacing: var(--letter-spacing);
+  background: var(--bg-color);
+  color: var(--text-primary);
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* ==============================================
+   HEADER - Warm Muted Style
+   ============================================== */
+.header {
+  background: var(--bg-color);
+  color: var(--text-primary);
+  padding: 20px 16px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.header-title {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 500;
+  text-align: center;
+  position: relative;
+}
+
+.header-subtitle {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  text-align: center;
+  color: var(--text-muted);
+  margin-top: 6px;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+.header-back {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 24px;
+  transition: var(--transition-fast);
+  z-index: 1;
+}
+
+.header-back:hover {
+  transform: translateY(-50%) scale(1.1);
+}
+
+.header-action {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  background: var(--card-bg);
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid var(--border-subtle);
+  transition: var(--transition-fast);
+  z-index: 1;
+}
+
+.header-action:hover {
+  background: var(--accent-pink);
+}
+
+/* Menu Icon */
+.header-menu {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 20px;
+  padding: 6px;
+  transition: var(--transition-fast);
+  z-index: 1;
+}
+
+.header-menu:hover {
+  opacity: 0.7;
+}
+
+/* ==============================================
+   TOGGLE TABS
+   ============================================== */
+.toggle-tabs {
+  display: flex;
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 8px;
+  gap: 8px;
+}
+
+.toggle-tab {
+  flex: 1;
+  padding: 12px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  transition: var(--transition-fast);
+}
+
+.toggle-tab.active {
+  background: var(--accent-pink);
+  color: var(--text-primary);
+}
+
+.toggle-tab:hover:not(.active) {
+  background: rgba(245, 200, 205, 0.3);
+  color: var(--text-primary);
+}
+
+/* ==============================================
+   WEATHER BANNER
+   ============================================== */
+.weather-banner {
+  background: var(--accent-pink);
+  color: var(--text-primary);
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.weather-icon {
+  font-size: 26px;
+}
+
+/* ==============================================
+   CONTENT AREA
+   ============================================== */
+.content {
+  padding: 20px 16px;
+  padding-bottom: 120px;
+  background: var(--bg-color);
+  position: relative;
+}
+
+/* ==============================================
+   BENTO GRID LAYOUT
+   ============================================== */
+.greeting-card {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  padding: 24px 20px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border-subtle);
+}
+
+.greeting-text {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+.bento-row {
+  display: grid;
+  grid-template-columns: 1fr 120px;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.bento-card {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  border: 1px solid var(--border-subtle);
+}
+
+/* Now Activity Card */
+.now-card {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  border: 1px solid var(--border-subtle);
+}
+
+.now-label {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.now-activity {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.now-time {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Petal Fall Widget */
+.petal-widget {
+  background-color: #454B50;
+  color: #FFFFFF;
+  border-radius: 20px;
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 130px;
+  min-width: 110px;
+}
+
+.petal-label {
+  font-size: 7px;
+  text-transform: uppercase;
+  opacity: 0.8;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+/* Gauge Container */
+.gauge-container {
+  position: relative;
+  width: 60px;
+  height: 35px;
+  margin-bottom: 6px;
+}
+
+/* Base Arc (background) */
+.gauge-arc-base {
+  position: absolute;
+  top: 0;
+  left: 5px;
+  width: 50px;
+  height: 50px;
+  border: 3px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  clip-path: inset(0 0 50% 0);
+}
+
+/* Progress Arc (animated) */
+.gauge-arc-progress {
+  position: absolute;
+  top: 0;
+  left: 5px;
+  width: 50px;
+  height: 50px;
+  border: 3px solid transparent;
+  border-top: 3px solid #F5C8CD;
+  border-right: 3px solid #F5C8CD;
+  border-radius: 50%;
+  clip-path: inset(0 0 50% 0);
+  transform: rotate(-90deg);
+  transform-origin: center center;
+  transition: transform 1s ease-in-out;
+}
+
+/* Petal Indicator */
+.gauge-petal {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 20px;
+  height: 25px;
+  margin-left: -10px;
+  font-size: 14px;
+  transform-origin: center 25px;
+  transform: rotate(-90deg);
+  transition: transform 1s ease-in-out;
+  filter: drop-shadow(0 0 3px rgba(245, 200, 205, 0.6));
+}
+
+.petal-temp {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 2px;
+}
+
+.petal-status {
+  font-size: 9px;
+  opacity: 0.7;
+  margin-top: 2px;
+}
+
+/* ==============================================
+   TRAVEL CARDS - Solid Style (No Glassmorphism)
+   ============================================== */
+.travel-card,
+.day-card {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-soft);
+  padding: 18px;
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: var(--transition-elegant);
+}
+
+.day-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+.day-card:active {
+  transform: scale(0.98);
+}
+
+.day-card-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.day-card-icon {
+  font-size: 28px;
+}
+
+.day-card-title {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+.day-card-subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* Count badge */
+.day-card-count {
+  background: var(--accent-pink);
+  color: var(--text-primary);
+  padding: 8px 14px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: var(--transition-fast);
+}
+
+.day-card:hover .day-card-count {
+  transform: scale(1.05);
+}
+
+/* ==============================================
+   CITY CARDS
+   ============================================== */
+.city-card {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: var(--transition-elegant);
+}
+
+.city-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+.city-card-header {
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.city-card-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.city-card-icon {
+  font-size: 32px;
+}
+
+.city-card-title {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.city-card-subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.city-card-expand {
+  color: var(--button-green);
+  font-size: 18px;
+  transition: var(--transition-fast);
+}
+
+.city-card:hover .city-card-expand {
+  transform: translateX(4px);
+}
+
+/* ==============================================
+   TIMELINE - Sakura Pink Markers
+   ============================================== */
+.timeline {
+  padding: 0 16px 16px;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 14px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  position: relative;
+  transition: var(--transition-fast);
+}
+
+.timeline-item:hover {
+  background: var(--card-bg);
+  margin: 0 -16px;
+  padding: 20px 16px;
+  border-radius: var(--radius-sm);
+}
+
+.timeline-item:last-child {
+  border-bottom: none;
+}
+
+/* Petal bloom indicator */
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 24px;
+  width: 12px;
+  height: 12px;
+  background: var(--accent-pink);
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(245, 200, 205, 0.5);
+}
+
+.timeline-time {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--button-green);
+  min-width: 55px;
+}
+
+.timeline-icon {
+  font-size: 22px;
+  min-width: 35px;
+  text-align: center;
+}
+
+.timeline-content {
+  flex: 1;
+}
+
+.timeline-title {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 16px;
+  margin-bottom: 6px;
+  color: var(--text-primary);
+}
+
+.timeline-subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.timeline-note {
+  font-size: 13px;
+  color: var(--text-primary);
+  background: var(--accent-pink);
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  margin-top: 10px;
+  border-left: 3px solid var(--button-green);
+}
+
+.timeline-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+/* ==============================================
+   DECORATIVE PETALS (Background Flourishes)
+   ============================================== */
+.petal {
+  position: fixed;
+  pointer-events: none;
+  opacity: 0.15;
+  z-index: 0;
+}
+
+.petal svg {
+  width: 100%;
+  height: 100%;
+}
+
+.petal-1 {
+  top: 12%;
+  left: 8%;
+  width: 24px;
+  height: 24px;
+  transform: rotate(-25deg);
+}
+
+.petal-2 {
+  top: 35%;
+  right: 5%;
+  width: 18px;
+  height: 18px;
+  transform: rotate(40deg);
+  opacity: 0.12;
+}
+
+.petal-3 {
+  bottom: 25%;
+  left: 12%;
+  width: 20px;
+  height: 20px;
+  transform: rotate(15deg);
+}
+
+.petal-4 {
+  top: 60%;
+  right: 10%;
+  width: 16px;
+  height: 16px;
+  transform: rotate(-50deg);
+  opacity: 0.1;
+}
+
+.petal-5 {
+  bottom: 40%;
+  right: 18%;
+  width: 22px;
+  height: 22px;
+  transform: rotate(70deg);
+  opacity: 0.08;
+}
+
+/* ==============================================
+   BENTO ITINERARY CARDS
+   ============================================== */
+.bento-itinerary-card {
+  display: flex;
+  align-items: center;
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border-subtle);
+  transition: var(--transition-elegant);
+}
+
+.bento-itinerary-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.card-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.time-stamp {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--button-green);
+  min-width: 50px;
+}
+
+/* Time Hanko - Hand-stamped style time badge */
+.time-hanko {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid rgba(240, 98, 146, 0.4);
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-family: var(--font-serif);
+  color: #F06292;
+  line-height: 1;
+  background: rgba(255, 255, 255, 0.3);
+  transform: rotate(-2deg);
+  min-width: 50px;
+}
+
+.time-hanko span {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.time-hanko .relative-time {
+  font-size: 10px;
+  font-weight: 400;
+  opacity: 0.8;
+  margin-top: 2px;
+}
+
+.transport-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+
+.transport-icon svg {
+  color: var(--text-primary);
+}
+
+.card-center {
+  flex: 1;
+  padding-left: 15px;
+}
+
+.card-center h3 {
+  font-family: var(--font-serif);
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.card-center p {
+  margin: 4px 0 0 0;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.card-note {
+  font-size: 12px;
+  color: var(--text-primary);
+  background: var(--accent-pink);
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-top: 8px;
+  border-left: 3px solid var(--button-green);
+}
+
+/* Action Stack - Stacked circular buttons */
+.action-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  margin-left: 16px;
+}
+
+.icon-point {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration: none;
+}
+
+.icon-point svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* Navigate: Moss Green Point */
+.navigate-point {
+  background-color: var(--button-green);
+  box-shadow: 0 4px 12px rgba(132, 150, 115, 0.25);
+}
+
+.navigate-point:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(132, 150, 115, 0.35);
+}
+
+/* Booking: Ghost Washi Point */
+.booking-point {
+  background-color: rgba(255, 255, 255, 0.5);
+  border: 1.5px solid rgba(69, 75, 80, 0.1);
+  backdrop-filter: blur(4px);
+}
+
+.booking-point:hover {
+  background-color: rgba(255, 255, 255, 0.8);
+  border-color: rgba(69, 75, 80, 0.2);
+}
+
+/* Sakura tap interaction */
+.icon-point:active {
+  transform: scale(0.88);
+  background-color: var(--accent-pink);
+}
+
+/* ==============================================
+   BUTTONS
+   ============================================== */
+.btn-small {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: var(--card-bg);
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-primary);
+  text-decoration: none;
+  border: 1px solid var(--border-subtle);
+  transition: var(--transition-fast);
+}
+
+.btn-small svg {
+  flex-shrink: 0;
+}
+
+.btn-small:hover {
+  background: var(--accent-pink);
+  border-color: var(--accent-pink);
+}
+
+.btn-small:active {
+  transform: scale(0.98);
+}
+
+/* Navigate/Map Buttons - Green */
+.btn-navigate,
+.btn-map {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: var(--button-green);
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #FFFFFF;
+  text-decoration: none;
+  border: none;
+  transition: var(--transition-fast);
+}
+
+.btn-navigate svg,
+.btn-map svg {
+  flex-shrink: 0;
+}
+
+.btn-navigate:hover,
+.btn-map:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* Add Button */
+.add-button {
+  display: block;
+  background: var(--card-bg);
+  border: 2px dashed var(--accent-pink);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  text-align: center;
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 14px;
+  transition: var(--transition-elegant);
+}
+
+.add-button:hover {
+  border-color: var(--button-green);
+  background: var(--accent-pink);
+  transform: translateY(-2px);
+}
+
+.add-button:active {
+  transform: scale(0.98);
+}
+
+/* Primary Button - Green */
+.btn-primary {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  background: var(--button-green);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(132, 150, 115, 0.35);
+  transition: var(--transition-elegant);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(132, 150, 115, 0.45);
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+/* Secondary Button */
+.btn-secondary {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 50px;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  margin-top: 12px;
+  transition: var(--transition-elegant);
+}
+
+.btn-secondary:hover {
+  background: var(--accent-pink);
+  border-color: var(--accent-pink);
+  transform: translateY(-2px);
+}
+
+/* Danger Button */
+.btn-danger {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  background: white;
+  color: #E53935;
+  border: 1px solid #E53935;
+  border-radius: 50px;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  margin-top: 24px;
+  transition: var(--transition-elegant);
+}
+
+.btn-danger:hover {
+  background: #FFEBEE;
+  transform: translateY(-2px);
+}
+
+/* ==============================================
+   BOTTOM NAVIGATION - 3 Items with Glassmorphism
+   ============================================== */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 430px;
+  background: rgba(235, 231, 222, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  padding: 10px 20px;
+  padding-bottom: max(10px, env(safe-area-inset-bottom));
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 10px;
+  font-weight: 500;
+  padding: 8px 16px;
+  transition: var(--transition-fast);
+}
+
+.nav-item.active {
+  color: var(--text-primary);
+}
+
+.nav-item:hover:not(.active) {
+  color: var(--text-primary);
+}
+
+.nav-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-fast);
+}
+
+.nav-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.nav-item.active .nav-icon {
+  transform: scale(1.1);
+}
+
+/* Center Hanko Button - Larger and Elevated */
+.nav-hanko {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 10px;
+  font-weight: 500;
+  padding: 0;
+  margin-top: -20px;
+  transition: var(--transition-fast);
+}
+
+.nav-hanko .nav-icon {
+  width: 56px;
+  height: 56px;
+  background: var(--accent-pink);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(245, 200, 205, 0.5);
+  border: 3px solid var(--card-bg);
+}
+
+.nav-hanko .nav-icon svg {
+  width: 40px;
+  height: 40px;
+}
+
+.nav-hanko:hover .nav-icon {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(245, 200, 205, 0.6);
+}
+
+.nav-hanko.active {
+  color: var(--text-primary);
+}
+
+/* ==============================================
+   BOOKINGS
+   ============================================== */
+.booking-section {
+  margin-bottom: 24px;
+}
+
+.booking-section-title {
+  font-family: var(--font-serif);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.booking-item {
+  background: var(--card-bg);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  padding: 16px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: var(--text-primary);
+  box-shadow: var(--shadow-soft);
+  transition: var(--transition-elegant);
+}
+
+.booking-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+  border-color: var(--accent-pink);
+}
+
+.booking-icon {
+  font-size: 26px;
+}
+
+.booking-info {
+  flex: 1;
+}
+
+.booking-title {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.booking-subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.booking-arrow {
+  color: var(--button-green);
+  font-size: 20px;
+  transition: var(--transition-fast);
+}
+
+.booking-item:hover .booking-arrow {
+  transform: translateX(4px);
+}
+
+/* ==============================================
+   BOOKING DETAIL
+   ============================================== */
+.detail-section {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow-soft);
+}
+
+.detail-title {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-primary);
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 14px;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  color: var(--text-muted);
+}
+
+.detail-value {
+  font-weight: 500;
+  text-align: right;
+  color: var(--text-primary);
+}
+
+.detail-notes {
+  background: var(--accent-pink);
+  padding: 16px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  line-height: 1.6;
+  border-left: 3px solid var(--button-green);
+}
+
+.attachment-list {
+  margin-top: 14px;
+}
+
+.attachment-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: var(--bg-color);
+  border-radius: var(--radius-sm);
+  margin-bottom: 10px;
+  font-size: 14px;
+  transition: var(--transition-fast);
+}
+
+.attachment-item:hover {
+  background: var(--accent-pink);
+}
+
+/* ==============================================
+   FORMS
+   ============================================== */
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-label {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  transition: var(--transition-fast);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--button-green);
+  box-shadow: 0 0 0 3px rgba(132, 150, 115, 0.15);
+}
+
+.form-input::placeholder {
+  color: var(--text-muted);
+}
+
+.form-row {
+  display: flex;
+  gap: 14px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+/* Type Selector */
+.type-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.type-option {
+  padding: 10px 16px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 50px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  background: var(--card-bg);
+}
+
+.type-option:hover {
+  border-color: var(--accent-pink);
+  background: rgba(245, 200, 205, 0.3);
+}
+
+.type-option.selected {
+  background: var(--button-green);
+  color: white;
+  border-color: var(--button-green);
+}
+
+/* ==============================================
+   SETTINGS
+   ============================================== */
+.settings-section {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow-soft);
+}
+
+.settings-title {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-primary);
+}
+
+.share-link {
+  background: var(--bg-color);
+  padding: 14px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  color: var(--text-muted);
+  word-break: break-all;
+  margin-bottom: 14px;
+  border: 1px solid var(--border-subtle);
+}
+
+.share-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.share-buttons .btn-small {
+  flex: 1;
+  justify-content: center;
+  padding: 12px;
+}
+
+.sync-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.sync-status.success {
+  color: var(--button-green);
+}
+
+.sync-time {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* ==============================================
+   DRAG HANDLE
+   ============================================== */
+.drag-handle {
+  color: var(--text-muted);
+  font-size: 18px;
+  cursor: grab;
+  padding: 6px;
+  transition: var(--transition-fast);
+}
+
+.drag-handle:hover {
+  color: var(--button-green);
+}
+
+/* ==============================================
+   ANIMATIONS
+   ============================================== */
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.4; }
+  50% { transform: translateY(-10px) rotate(10deg); opacity: 0.6; }
+}
+
+/* ==============================================
+   RESPONSIVE - Desktop Phone Frame
+   ============================================== */
+@media (min-width: 500px) {
+  body {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #1a1a2e 100%);
+    padding: 30px;
+  }
+
+  .phone-frame {
+    background: var(--bg-color);
+    border-radius: 45px;
+    overflow: hidden;
+    box-shadow:
+      0 30px 60px rgba(0, 0, 0, 0.4),
+      0 0 0 12px #2a2a4a,
+      inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+    position: relative;
+  }
+
+  .phone-frame::before {
+    content: '';
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90px;
+    height: 28px;
+    background: #1a1a2e;
+    border-radius: 20px;
+    z-index: 200;
+  }
+
+  /* Dynamic Island style camera */
+  .phone-frame::after {
+    content: '';
+    position: absolute;
+    top: 18px;
+    left: calc(50% + 25px);
+    width: 12px;
+    height: 12px;
+    background: #0a0a15;
+    border-radius: 50%;
+    z-index: 201;
+    box-shadow: inset 0 0 0 2px #1a1a2e;
+  }
+}
+
+/* ==============================================
+   SCROLLBAR STYLING
+   ============================================== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent-pink);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--button-green);
+}
+
+/* ==============================================
+   SELECTION STYLING
+   ============================================== */
+::selection {
+  background: var(--accent-pink);
+  color: var(--text-primary);
+}

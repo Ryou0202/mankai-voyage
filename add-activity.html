@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Add Activity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="phone-frame">
+    <!-- Header -->
+    <div class="header">
+      <a href="day.html" class="header-back">✕</a>
+      <div class="header-title">Add Activity</div>
+      <a href="day.html" class="header-action">Save</a>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+      <div class="form-group">
+        <label class="form-label">Title *</label>
+        <input type="text" class="form-input" placeholder="e.g., Visit Senso-ji Temple">
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Day</label>
+          <select class="form-input">
+            <option>Day 1 - Mar 15</option>
+            <option>Day 2 - Mar 16</option>
+            <option>Day 3 - Mar 17</option>
+            <option>Day 4 - Mar 18</option>
+            <option>Day 5 - Mar 19</option>
+            <option>Day 6 - Mar 20</option>
+            <option>Day 7 - Mar 21</option>
+            <option>Day 8 - Mar 22</option>
+            <option>Day 9 - Mar 23</option>
+            <option>Day 10 - Mar 24</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Time (optional)</label>
+          <input type="time" class="form-input">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">City</label>
+        <select class="form-input">
+          <option>Tokyo</option>
+          <option>Kyoto</option>
+          <option>Osaka</option>
+          <option>Hakone</option>
+          <option>+ Add new city</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Type</label>
+        <div class="type-selector">
+          <span class="type-option">🍜 Food</span>
+          <span class="type-option selected">👀 See</span>
+          <span class="type-option"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 11V19C4 20.1 4.9 21 6 21H18C19.1 21 20 20.1 20 19V11M4 11L5.5 5H18.5L20 11M4 11H20"/><circle cx="8" cy="16" r="1" fill="currentColor"/><circle cx="16" cy="16" r="1" fill="currentColor"/></svg> Transport</span>
+          <span class="type-option">🏨 Stay</span>
+          <span class="type-option"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16L12 10L3 16V14L12 8L21 14V16Z"/><path d="M12 21V10" stroke-dasharray="2 2"/></svg> Flight</span>
+          <span class="type-option">📌 Other</span>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Address / Location</label>
+        <input type="text" class="form-input" placeholder="e.g., 2-3-1 Asakusa, Taito City">
+        <a href="#" class="btn-small" style="margin-top: 8px; display: inline-flex;">
+          📍 Paste from Google Maps
+        </a>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Notes</label>
+        <textarea class="form-input" rows="4" placeholder="Tips, reminders, things to know..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Link to Booking (optional)</label>
+        <select class="form-input">
+          <option>None</option>
+          <option>🏨 Hotel Gracery Shinjuku</option>
+          <option>NH203 → Tokyo Narita (Flight)</option>
+          <option>🎫 TeamLab Borderless</option>
+        </select>
+      </div>
+
+      <a href="day.html" class="btn-primary">Save Activity</a>
+
+      <!-- Only show delete for editing existing -->
+      <a href="#" class="btn-danger" style="display: none;">Delete Activity</a>
+    </div>
+  </div>
+</body>
+</html>

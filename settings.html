@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Settings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="phone-frame">
+    <!-- Header -->
+    <div class="header">
+      <a href="index.html" class="header-back">←</a>
+      <div class="header-title">Settings</div>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+      <div class="settings-section">
+        <div class="settings-title">
+          <span>👥</span>
+          Share Trip
+        </div>
+        <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 12px;">
+          Share this link with your partner to view and edit the trip together:
+        </p>
+        <div class="share-link">
+          https://japan-trip.vercel.app/trip/abc123xyz
+        </div>
+        <div class="share-buttons">
+          <a href="#" class="btn-small">📋 Copy Link</a>
+          <a href="#" class="btn-small">📤 Share</a>
+        </div>
+      </div>
+
+      <div class="settings-section">
+        <div class="settings-title">
+          <span>🔄</span>
+          Sync Status
+        </div>
+        <div class="sync-status success">
+          ✅ Up to date
+        </div>
+        <div class="sync-time">Last synced: 2 minutes ago</div>
+        <a href="#" class="btn-small" style="margin-top: 12px; display: inline-flex;">
+          🔄 Sync Now
+        </a>
+      </div>
+
+      <div class="settings-section">
+        <div class="settings-title">
+          <span>📱</span>
+          Offline Mode
+        </div>
+        <div class="sync-status success">
+          ✅ Ready for offline use
+        </div>
+        <p style="font-size: 13px; color: var(--text-muted); margin-top: 8px;">
+          All trip data is saved locally. You can access everything without internet.
+        </p>
+      </div>
+
+      <div class="settings-section">
+        <div class="settings-title">
+          <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
+          Trip Details
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Trip Name</span>
+          <span class="detail-value">Japan Trip 2026</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Start Date</span>
+          <span class="detail-value">March 15, 2026</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">End Date</span>
+          <span class="detail-value">March 25, 2026</span>
+        </div>
+        <a href="#" class="btn-small" style="margin-top: 12px; display: inline-flex;">
+          ✏️ Edit Trip Details
+        </a>
+      </div>
+
+      <div class="settings-section">
+        <div class="settings-title">
+          <span>📤</span>
+          Export
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <a href="#" class="btn-small">📄 Export PDF</a>
+          <a href="#" class="btn-small"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg> Export to Calendar</a>
+        </div>
+      </div>
+
+      <a href="#" class="btn-danger">🗑️ Delete Trip</a>
+    </div>
+
+    <!-- Bottom Nav - 3 Items -->
+    <nav class="bottom-nav">
+      <!-- Pagoda Icon - Schedule/Itinerary -->
+      <a href="index.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2v3M5 8h14M4 12h16M2 17h20M6 5l1 3M18 5l-1 3M7 8l1 4M17 8l-1 4M8 12l1 5M16 12l-1 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        Schedule
+      </a>
+
+      <!-- Sakura Hanko Button - Center, Larger -->
+      <a href="add-activity.html" class="nav-hanko">
+        <span class="nav-icon">
+          <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- 5-petal sakura flower -->
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(0 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(72 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(144 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(216 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(288 50 50)"/>
+            <!-- Center -->
+            <circle cx="50" cy="50" r="8" fill="#FFB7C5"/>
+          </svg>
+        </span>
+        Add
+      </a>
+
+      <!-- Note Icon -->
+      <a href="notes.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        Note
+      </a>
+    </nav>
+  </div>
+</body>
+</html>

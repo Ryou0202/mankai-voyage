@@ -1,0 +1,12 @@
+# Design reference files
+*.txt
+
+# Notes
+PROJECT-NOTES.md
+
+# Vercel
+.vercel
+
+# OS files
+.DS_Store
+Thumbs.db
