@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-  <title>Day 1 - Tokyo</title>
+  <meta name="theme-color" content="#F5C8CD">
+  <title id="page-title">Day View - Mankai Voyage</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
@@ -20,10 +21,13 @@
   <div class="phone-frame">
     <!-- Header -->
     <div class="header">
-      <a href="index.html" class="header-back">←</a>
-      <div class="header-title">Day 1 - Tokyo</div>
-      <div class="header-subtitle">Sat, March 15</div>
-      <!-- TODO: Replace with full menu for Bookings, Notes, Settings -->
+      <a href="index.html" class="header-back">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M15 18L9 12L15 6"/>
+        </svg>
+      </a>
+      <div class="header-title" id="header-title">Day 1 - Osaka</div>
+      <div class="header-subtitle" id="header-subtitle">Wed, March 18</div>
       <a href="settings.html" class="header-menu" style="right: 16px; top: 20px; transform: none;">
         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
           <circle cx="10" cy="4" r="2" fill="currentColor"/>
@@ -40,129 +44,13 @@
     </div>
 
     <!-- Bento Itinerary Cards -->
-    <div class="content">
-      <!-- Flight Arrival -->
-      <div class="bento-itinerary-card">
-        <div class="card-left">
-          <div class="time-hanko" data-time="2026-03-15T09:00:00">
-            <span>09:00</span>
-            <span class="relative-time"></span>
-          </div>
-          <div class="transport-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M3 12l9-9 9 9-9 3-9-3z" />
-              <path d="M12 3v18l-5-6" />
-              <path d="M12 15l5-6" />
-            </svg>
-          </div>
-        </div>
-        <div class="card-center">
-          <h3>Arrive Narita (NH203)</h3>
-          <p>Terminal 1, Gate 23</p>
-        </div>
-        <div class="action-stack">
-          <a href="https://www.google.com/maps/search/?api=1&query=Narita+Airport+Terminal+1" target="_blank" class="icon-point navigate-point" title="Navigate">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-              <path d="M4 7h16M4 11h16M7 7v13M17 7v13M2 7c2-1 4-1 6-1s4 0 6 1 4 1 6 0"/>
-            </svg>
-          </a>
-          <a href="booking-detail.html" class="icon-point booking-point" title="Booking">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#454B50" stroke-width="2">
-              <path d="M7 8l5-5 5 5v11a2 2 0 01-2 2H9a2 2 0 01-2-2V8z"/>
-              <path d="M11 13h2M12 12v2" stroke-opacity="0.6"/>
-            </svg>
-          </a>
-        </div>
-      </div>
-
-      <!-- Train -->
-      <div class="bento-itinerary-card">
-        <div class="card-left">
-          <div class="time-hanko" data-time="2026-03-15T11:30:00">
-            <span>11:30</span>
-            <span class="relative-time"></span>
-          </div>
-          <div class="transport-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M7 5h10l2 8H5l2-8zM4 13h16v5c0 1.1-.9 2-2 2H6c-1.1 0-2-.9-2-2v-5z" />
-              <path d="M9 16h6" />
-              <path d="M2 21h20" />
-            </svg>
-          </div>
-        </div>
-        <div class="card-center">
-          <h3>Train to Shinjuku</h3>
-          <p>Narita Express, Car 5</p>
-        </div>
-        <div class="action-stack">
-          <a href="https://www.google.com/maps/search/?api=1&query=Shinjuku+Station+Tokyo" target="_blank" class="icon-point navigate-point" title="Navigate">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-              <path d="M4 7h16M4 11h16M7 7v13M17 7v13M2 7c2-1 4-1 6-1s4 0 6 1 4 1 6 0"/>
-            </svg>
-          </a>
-        </div>
-      </div>
-
-      <!-- Hotel Check-in -->
-      <div class="bento-itinerary-card">
-        <div class="card-left">
-          <div class="time-hanko" data-time="2026-03-15T14:00:00">
-            <span>14:00</span>
-            <span class="relative-time"></span>
-          </div>
-          <div class="transport-icon">
-            <span style="font-size: 24px;">🏨</span>
-          </div>
-        </div>
-        <div class="card-center">
-          <h3>Check-in Hotel Gracery</h3>
-          <p>Shinjuku, Room 1205</p>
-          <p style="font-size: 11px; color: #849673;">Conf: HG-28491</p>
-        </div>
-        <div class="action-stack">
-          <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Gracery+Shinjuku+Tokyo" target="_blank" class="icon-point navigate-point" title="Navigate">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-              <path d="M4 7h16M4 11h16M7 7v13M17 7v13M2 7c2-1 4-1 6-1s4 0 6 1 4 1 6 0"/>
-            </svg>
-          </a>
-          <a href="booking-detail.html" class="icon-point booking-point" title="Booking">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#454B50" stroke-width="2">
-              <path d="M7 8l5-5 5 5v11a2 2 0 01-2 2H9a2 2 0 01-2-2V8z"/>
-              <path d="M11 13h2M12 12v2" stroke-opacity="0.6"/>
-            </svg>
-          </a>
-        </div>
-      </div>
-
-      <!-- Dinner -->
-      <div class="bento-itinerary-card">
-        <div class="card-left">
-          <div class="time-hanko" data-time="2026-03-15T18:00:00">
-            <span>18:00</span>
-            <span class="relative-time"></span>
-          </div>
-          <div class="transport-icon">
-            <span style="font-size: 24px;">🍜</span>
-          </div>
-        </div>
-        <div class="card-center">
-          <h3>Dinner - Ichiran Ramen</h3>
-          <p>Shinjuku branch</p>
-          <div class="card-note">💡 Get tickets from vending machine first</div>
-        </div>
-        <div class="action-stack">
-          <a href="https://www.google.com/maps/search/?api=1&query=Ichiran+Ramen+Shinjuku+Tokyo" target="_blank" class="icon-point navigate-point" title="Navigate">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-              <path d="M4 7h16M4 11h16M7 7v13M17 7v13M2 7c2-1 4-1 6-1s4 0 6 1 4 1 6 0"/>
-            </svg>
-          </a>
-        </div>
-      </div>
+    <div class="content" id="activities-container">
+      <!-- Activities will be populated by JavaScript -->
     </div>
 
     <!-- Add Activity Button -->
     <div style="padding: 0 16px 100px;">
-      <a href="add-activity.html" class="add-button">+ Add Activity</a>
+      <a href="add-activity.html" class="add-button" id="add-activity-btn">+ Add Activity</a>
     </div>
 
     <!-- Bottom Nav - 3 Items -->
@@ -178,7 +66,7 @@
       </a>
 
       <!-- Sakura Hanko Button - Center, Larger -->
-      <a href="add-activity.html" class="nav-hanko">
+      <a href="add-activity.html" class="nav-hanko" id="nav-add-btn">
         <span class="nav-icon">
           <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
             <!-- 5-petal sakura flower -->
@@ -207,7 +95,193 @@
     </nav>
   </div>
 
+  <!-- Load Trip Data -->
+  <script src="data.js"></script>
+
   <!-- Shared Weather Script -->
   <script src="weather.js"></script>
+
+  <!-- Google Maps API -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAT1pajSyNxnij0aRu-qf8_vyOM_kpEvCM&libraries=places" async defer></script>
+
+  <script>
+    // Get day number from URL
+    const urlParams = new URLSearchParams(window.location.search);
+    const dayNumber = parseInt(urlParams.get('day')) || 1;
+
+    // Get day data from TRIP_DATA
+    const dayData = TRIP_DATA.days.find(d => d.day === dayNumber);
+
+    // Format date for display
+    function formatDate(dateStr) {
+      const date = new Date(dateStr + 'T00:00:00');
+      const options = { weekday: 'short', month: 'short', day: 'numeric' };
+      return date.toLocaleDateString('en-US', options);
+    }
+
+    // Get activity icon based on type
+    function getActivityIcon(type) {
+      const icons = {
+        flight: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16L12 10L3 16V14L12 8L21 14V16Z"/><path d="M12 21V10" stroke-dasharray="2 2"/></svg>',
+        transport: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5h10l2 8H5l2-8zM4 13h16v5c0 1.1-.9 2-2 2H6c-1.1 0-2-.9-2-2v-5z" /><path d="M9 16h6" /><path d="M2 21h20" /></svg>',
+        stay: '<span style="font-size: 24px;">🏨</span>',
+        food: '<span style="font-size: 24px;">🍜</span>',
+        see: '<span style="font-size: 24px;">👀</span>',
+        other: '<span style="font-size: 24px;">📌</span>'
+      };
+      return icons[type] || icons.other;
+    }
+
+    // Get custom activities from localStorage
+    function getCustomActivities() {
+      return JSON.parse(localStorage.getItem('customActivities') || '[]');
+    }
+
+    // Render activities
+    function renderActivities() {
+      if (!dayData) {
+        document.getElementById('activities-container').innerHTML = '<p style="padding: 20px; text-align: center; color: var(--text-muted);">Day not found</p>';
+        return;
+      }
+
+      // Update header
+      document.getElementById('page-title').textContent = `Day ${dayData.day} - ${dayData.city}`;
+      document.getElementById('header-title').textContent = `Day ${dayData.day} - ${dayData.city}`;
+      document.getElementById('header-subtitle').textContent = formatDate(dayData.date);
+
+      // Update add activity link with day parameter
+      document.getElementById('add-activity-btn').href = `add-activity.html?day=${dayNumber}`;
+      document.getElementById('nav-add-btn').href = `add-activity.html?day=${dayNumber}`;
+
+      // Get custom activities for this day
+      const customActivities = getCustomActivities().filter(a => a.dayNumber === dayNumber);
+
+      // Combine and sort all activities
+      const allActivities = [
+        ...dayData.activities.map(a => ({ ...a, isCustom: false })),
+        ...customActivities.map(a => ({ ...a, isCustom: true }))
+      ];
+
+      // Sort by time (activities without time go at the end)
+      allActivities.sort((a, b) => {
+        if (!a.time && !b.time) return 0;
+        if (!a.time) return 1;
+        if (!b.time) return -1;
+        return a.time.localeCompare(b.time);
+      });
+
+      const container = document.getElementById('activities-container');
+
+      if (allActivities.length === 0) {
+        container.innerHTML = '<p style="padding: 40px 20px; text-align: center; color: var(--text-muted);">No activities planned for this day.<br>Tap the + button to add one!</p>';
+        return;
+      }
+
+      container.innerHTML = allActivities.map(activity => {
+        const icon = getActivityIcon(activity.type);
+        const timeDisplay = activity.time || '--:--';
+        const locationDisplay = activity.location ? `<p>${activity.location}</p>` : '';
+        const noteDisplay = activity.notes ? `<div class="card-note">${activity.notes}</div>` : '';
+
+        // Create navigation button if location exists
+        const navButton = activity.location ?
+          `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(activity.location)}"
+              target="_blank" class="icon-point navigate-point" title="Navigate">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+              <path d="M12 2L19 21L12 17L5 21L12 2Z"/>
+            </svg>
+          </a>` : '';
+
+        // Create booking button if booking reference exists
+        const bookingButton = activity.bookingRef ?
+          `<a href="booking-detail.html" class="icon-point booking-point" title="Booking">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#454B50" stroke-width="2">
+              <path d="M7 8l5-5 5 5v11a2 2 0 01-2 2H9a2 2 0 01-2-2V8z"/>
+              <path d="M11 13h2M12 12v2" stroke-opacity="0.6"/>
+            </svg>
+          </a>` : '';
+
+        // Create edit button for custom activities
+        const editButton = activity.isCustom ?
+          `<a href="add-activity.html?edit=${activity.id}&day=${dayNumber}" class="icon-point booking-point" title="Edit">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#454B50" stroke-width="2">
+              <path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/>
+              <path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/>
+            </svg>
+          </a>` : '';
+
+        return `
+          <div class="bento-itinerary-card${activity.isCustom ? ' custom-activity' : ''}" data-id="${activity.id}">
+            <div class="card-left">
+              <div class="time-hanko" data-time="${dayData.date}T${activity.time || '00:00'}:00">
+                <span>${timeDisplay}</span>
+                <span class="relative-time"></span>
+              </div>
+              <div class="transport-icon">
+                ${icon}
+              </div>
+            </div>
+            <div class="card-center">
+              <h3>${activity.title}</h3>
+              ${locationDisplay}
+              ${noteDisplay}
+            </div>
+            <div class="action-stack">
+              ${navButton}
+              ${bookingButton}
+              ${editButton}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Update relative times
+      updateRelativeTimes();
+    }
+
+    // Update relative times for time hanko elements
+    function updateRelativeTimes() {
+      const now = new Date();
+      document.querySelectorAll('.time-hanko[data-time]').forEach(el => {
+        const time = new Date(el.dataset.time);
+        const diff = time - now;
+        const relativeEl = el.querySelector('.relative-time');
+
+        if (!relativeEl) return;
+
+        if (isNaN(time.getTime())) {
+          relativeEl.textContent = '';
+          return;
+        }
+
+        const hours = Math.abs(Math.round(diff / (1000 * 60 * 60)));
+        const minutes = Math.abs(Math.round(diff / (1000 * 60)));
+
+        if (diff > 0) {
+          if (minutes < 60) {
+            relativeEl.textContent = `in ${minutes}m`;
+          } else if (hours < 24) {
+            relativeEl.textContent = `in ${hours}h`;
+          } else {
+            relativeEl.textContent = '';
+          }
+        } else {
+          if (minutes < 60) {
+            relativeEl.textContent = `${minutes}m ago`;
+          } else if (hours < 24) {
+            relativeEl.textContent = `${hours}h ago`;
+          } else {
+            relativeEl.textContent = '';
+          }
+        }
+      });
+    }
+
+    // Initialize
+    renderActivities();
+
+    // Update relative times every minute
+    setInterval(updateRelativeTimes, 60000);
+  </script>
 </body>
 </html>

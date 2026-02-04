@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>All Days - Mankai Voyage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Decorative Petals -->
+  <div class="petal petal-1"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+  <div class="petal petal-2"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+  <div class="petal petal-3"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+
+  <div class="phone-frame">
+    <!-- Header -->
+    <div class="header">
+      <a href="index.html" class="header-back">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M15 18L9 12L15 6"/>
+        </svg>
+      </a>
+      <div class="header-container">
+        <h1 class="trip-title" style="font-size: 18px;">MANKAI <span class="trip-voyage">Voyage</span></h1>
+        <svg class="trip-icon" width="40" height="40" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="24" stroke="#1A1A1A" stroke-width="0.5" opacity="0.2"/>
+          <g opacity="0.8">
+            <path d="M32 32C32 32 37 27 41 23C42 22 44 22 45 23C46 24 46 26 45 27L43 28L45 29C46 30 46 32 45 33C44 34 42 34 41 33C37 29 32 32 32 32Z" fill="#F5C8CD"/>
+            <path d="M32 32C32 32 37 37 41 41C42 42 42 44 41 45C40 46 38 46 37 45L36 43L35 45C34 46 32 46 31 45C30 44 30 42 31 41C35 37 32 32 32 32Z" fill="#F5C8CD"/>
+            <path d="M32 32C32 32 27 37 23 41C22 42 20 42 19 41C18 40 18 38 19 37L21 36L19 35C18 34 18 32 19 31C20 30 22 30 23 31C27 35 32 32 32 32Z" fill="#F5C8CD"/>
+            <path d="M32 32C32 32 27 27 23 23C22 22 22 20 23 19C24 18 26 18 27 19L28 21L29 19C30 18 32 18 33 19C34 20 34 22 33 23C29 27 32 32 32 32Z" fill="#F5C8CD"/>
+          </g>
+          <path d="M10 32L32 30.5V33.5L10 32Z" fill="#1A1A1A"/>
+          <path d="M54 32L32 30.5V33.5L54 32Z" fill="#1A1A1A"/>
+          <path d="M32 10L30.5 32H33.5L32 10Z" fill="#1A1A1A"/>
+          <path d="M32 54L30.5 32H33.5L32 54Z" fill="#1A1A1A"/>
+          <circle cx="32" cy="32" r="1.5" fill="#FFFFFF"/>
+          <circle cx="32" cy="32" r="0.8" fill="#1A1A1A"/>
+        </svg>
+      </div>
+      <a href="settings.html" class="header-menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="10" cy="4" r="2" fill="currentColor"/>
+          <circle cx="10" cy="10" r="2" fill="currentColor"/>
+          <circle cx="10" cy="16" r="2" fill="currentColor"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Toggle Tabs -->
+    <div class="toggle-tabs" id="toggle-tabs">
+      <a href="days.html" class="toggle-tab active">View by Day</a>
+      <a href="city.html" class="toggle-tab">View by City</a>
+    </div>
+
+    <!-- Content -->
+    <div class="content" id="days-container">
+      <!-- Day cards will be populated by JavaScript -->
+    </div>
+
+    <!-- Bottom Nav -->
+    <nav class="bottom-nav">
+      <a href="index.html" class="nav-item active">
+        <span class="nav-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2v3M5 8h14M4 12h16M2 17h20M6 5l1 3M18 5l-1 3M7 8l1 4M17 8l-1 4M8 12l1 5M16 12l-1 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        Schedule
+      </a>
+
+      <a href="add-activity.html" class="nav-hanko">
+        <span class="nav-icon">
+          <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(0 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(72 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(144 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(216 50 50)"/>
+            <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(288 50 50)"/>
+            <circle cx="50" cy="50" r="8" fill="#FFB7C5"/>
+          </svg>
+        </span>
+        Add
+      </a>
+
+      <a href="notes.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        Note
+      </a>
+    </nav>
+  </div>
+
+  <!-- Load Trip Data -->
+  <script src="data.js"></script>
+
+  <script>
+    // City icons
+    const cityIcons = {
+      'Osaka': '🏯',
+      'Kyoto': '⛩️',
+      'Hakone': '🗻',
+      'Tokyo': '🗼'
+    };
+
+    // Format date for display
+    function formatDate(dateStr) {
+      const date = new Date(dateStr + 'T00:00:00');
+      const options = { weekday: 'short', month: 'short', day: 'numeric' };
+      return date.toLocaleDateString('en-US', options);
+    }
+
+    // Render all days
+    function renderAllDays() {
+      const container = document.getElementById('days-container');
+
+      container.innerHTML = TRIP_DATA.days.map(day => {
+        const icon = cityIcons[day.city] || '📍';
+
+        return `
+          <a href="day.html?day=${day.day}" class="day-card">
+            <div class="day-card-left">
+              <span class="day-card-icon">${icon}</span>
+              <div>
+                <div class="day-card-title">Day ${day.day} - ${day.city}</div>
+                <div class="day-card-subtitle">${formatDate(day.date)} • ${day.title}</div>
+              </div>
+            </div>
+            <span class="day-card-count">${day.activities.length} activities</span>
+          </a>
+        `;
+      }).join('');
+    }
+
+    // Scroll-hiding tab bar
+    const toggleTabs = document.getElementById('toggle-tabs');
+    const content = document.querySelector('.content');
+    let lastScrollTop = 0;
+
+    content.addEventListener('scroll', () => {
+      const scrollTop = content.scrollTop;
+      if (scrollTop > lastScrollTop && scrollTop > 50) {
+        toggleTabs.classList.add('tabs-hidden');
+      } else {
+        toggleTabs.classList.remove('tabs-hidden');
+      }
+      lastScrollTop = scrollTop;
+    });
+
+    // Initialize
+    renderAllDays();
+  </script>
+</body>
+</html>

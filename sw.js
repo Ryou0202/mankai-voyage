@@ -1,9 +1,10 @@
 // Service Worker for Japan Trip PWA
-const CACHE_NAME = 'japan-trip-v1';
+const CACHE_NAME = 'mankai-voyage-v1';
 const urlsToCache = [
   '/',
   '/index.html',
   '/day.html',
+  '/days.html',
   '/city.html',
   '/bookings.html',
   '/booking-detail.html',
@@ -13,6 +14,7 @@ const urlsToCache = [
   '/settings.html',
   '/styles.css',
   '/weather.js',
+  '/data.js',
   '/manifest.json'
 ];
 
@@ -24,25 +26,22 @@ self.addEventListener('install', event => {
   );
 });
 
-// Fetch - serve from cache, fallback to network
+// Fetch - network first, fallback to cache (better for development)
 self.addEventListener('fetch', event => {
   event.respondWith(
-    caches.match(event.request)
+    fetch(event.request)
       .then(response => {
-        if (response) {
-          return response;
+        // Got network response, cache it and return
+        if (response && response.status === 200) {
+          const responseToCache = response.clone();
+          caches.open(CACHE_NAME)
+            .then(cache => cache.put(event.request, responseToCache));
         }
-        return fetch(event.request)
-          .then(response => {
-            // Cache new requests
-            if (!response || response.status !== 200 || response.type !== 'basic') {
-              return response;
-            }
-            const responseToCache = response.clone();
-            caches.open(CACHE_NAME)
-              .then(cache => cache.put(event.request, responseToCache));
-            return response;
-          });
+        return response;
+      })
+      .catch(() => {
+        // Network failed, try cache
+        return caches.match(event.request);
       })
   );
 });

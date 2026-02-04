@@ -3,19 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-  <title>View by City</title>
+  <title>View by City - Mankai Voyage</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <!-- Decorative Petals -->
+  <div class="petal petal-1"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+  <div class="petal petal-2"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+  <div class="petal petal-3"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
+
   <div class="phone-frame">
     <!-- Header -->
     <div class="header">
-      <div class="header-title">JAPAN TRIP 2026</div>
-      <div class="header-subtitle">March 15-25 (10 days)</div>
-      <!-- TODO: Replace with full menu for Bookings, Notes, Settings -->
+      <div class="header-container">
+        <h1 class="trip-title">MANKAI <span class="trip-voyage">Voyage</span></h1>
+        <svg class="trip-icon" width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="24" stroke="#1A1A1A" stroke-width="0.5" opacity="0.2"/>
+          <g opacity="0.8">
+            <path d="M32 32C32 32 37 27 41 23C42 22 44 22 45 23C46 24 46 26 45 27L43 28L45 29C46 30 46 32 45 33C44 34 42 34 41 33C37 29 32 32 32 32Z" fill="#F5C8CD"/>
+            <path d="M32 32C32 32 37 37 41 41C42 42 42 44 41 45C40 46 38 46 37 45L36 43L35 45C34 46 32 46 31 45C30 44 30 42 31 41C35 37 32 32 32 32Z" fill="#F5C8CD"/>
+            <path d="M32 32C32 32 27 37 23 41C22 42 20 42 19 41C18 40 18 38 19 37L21 36L19 35C18 34 18 32 19 31C20 30 22 30 23 31C27 35 32 32 32 32Z" fill="#F5C8CD"/>
+            <path d="M32 32C32 32 27 27 23 23C22 22 22 20 23 19C24 18 26 18 27 19L28 21L29 19C30 18 32 18 33 19C34 20 34 22 33 23C29 27 32 32 32 32Z" fill="#F5C8CD"/>
+          </g>
+          <path d="M10 32L32 30.5V33.5L10 32Z" fill="#1A1A1A"/>
+          <path d="M54 32L32 30.5V33.5L54 32Z" fill="#1A1A1A"/>
+          <path d="M32 10L30.5 32H33.5L32 10Z" fill="#1A1A1A"/>
+          <path d="M32 54L30.5 32H33.5L32 54Z" fill="#1A1A1A"/>
+          <circle cx="32" cy="32" r="1.5" fill="#FFFFFF"/>
+          <circle cx="32" cy="32" r="0.8" fill="#1A1A1A"/>
+        </svg>
+      </div>
       <a href="settings.html" class="header-menu">
         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
           <circle cx="10" cy="4" r="2" fill="currentColor"/>
@@ -26,82 +46,18 @@
     </div>
 
     <!-- Toggle Tabs -->
-    <div class="toggle-tabs">
-      <a href="index.html" class="toggle-tab">View by Day</a>
+    <div class="toggle-tabs" id="toggle-tabs">
+      <a href="days.html" class="toggle-tab">View by Day</a>
       <a href="city.html" class="toggle-tab active">View by City</a>
     </div>
 
     <!-- Content -->
-    <div class="content">
-      <div class="city-card">
-        <a href="day.html" class="city-card-header">
-          <div class="city-card-left">
-            <span class="city-card-icon">🏙️</span>
-            <div>
-              <div class="city-card-title">TOKYO</div>
-              <div class="city-card-subtitle">Days 1-3 • 13 activities • 3 bookings</div>
-            </div>
-          </div>
-          <span class="city-card-expand">▶</span>
-        </a>
-      </div>
-
-      <div class="city-card">
-        <a href="day.html" class="city-card-header">
-          <div class="city-card-left">
-            <span class="city-card-icon">⛩️</span>
-            <div>
-              <div class="city-card-title">KYOTO</div>
-              <div class="city-card-subtitle">Days 4-5 • 11 activities • 1 booking</div>
-            </div>
-          </div>
-          <span class="city-card-expand">▶</span>
-        </a>
-      </div>
-
-      <div class="city-card">
-        <a href="day.html" class="city-card-header">
-          <div class="city-card-left">
-            <span class="city-card-icon">🏯</span>
-            <div>
-              <div class="city-card-title">OSAKA</div>
-              <div class="city-card-subtitle">Days 6-7 • 7 activities • 1 booking</div>
-            </div>
-          </div>
-          <span class="city-card-expand">▶</span>
-        </a>
-      </div>
-
-      <div class="city-card">
-        <a href="day.html" class="city-card-header">
-          <div class="city-card-left">
-            <span class="city-card-icon">🗻</span>
-            <div>
-              <div class="city-card-title">HAKONE</div>
-              <div class="city-card-subtitle">Days 8-9 • 7 activities • 1 booking</div>
-            </div>
-          </div>
-          <span class="city-card-expand">▶</span>
-        </a>
-      </div>
-
-      <div class="city-card">
-        <a href="day.html" class="city-card-header">
-          <div class="city-card-left">
-            <span class="city-card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16L12 10L3 16V14L12 8L21 14V16Z"/><path d="M12 21V10" stroke-dasharray="2 2"/></svg></span>
-            <div>
-              <div class="city-card-title">DEPARTURE</div>
-              <div class="city-card-subtitle">Day 10 • 2 activities • 1 booking</div>
-            </div>
-          </div>
-          <span class="city-card-expand">▶</span>
-        </a>
-      </div>
+    <div class="content" id="cities-container">
+      <!-- City cards will be populated by JavaScript -->
     </div>
 
     <!-- Bottom Nav - 3 Items -->
     <nav class="bottom-nav">
-      <!-- Pagoda Icon - Schedule/Itinerary -->
       <a href="index.html" class="nav-item active">
         <span class="nav-icon">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -111,24 +67,20 @@
         Schedule
       </a>
 
-      <!-- Sakura Hanko Button - Center, Larger -->
       <a href="add-activity.html" class="nav-hanko">
         <span class="nav-icon">
           <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <!-- 5-petal sakura flower -->
             <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(0 50 50)"/>
             <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(72 50 50)"/>
             <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(144 50 50)"/>
             <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(216 50 50)"/>
             <ellipse cx="50" cy="25" rx="12" ry="18" fill="#FFFFFF" transform="rotate(288 50 50)"/>
-            <!-- Center -->
             <circle cx="50" cy="50" r="8" fill="#FFB7C5"/>
           </svg>
         </span>
         Add
       </a>
 
-      <!-- Note Icon -->
       <a href="notes.html" class="nav-item">
         <span class="nav-icon">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -140,5 +92,226 @@
       </a>
     </nav>
   </div>
+
+  <!-- Load Trip Data -->
+  <script src="data.js"></script>
+
+  <script>
+    // City icons mapping
+    const cityIcons = {
+      'Osaka': '🏯',
+      'Kyoto': '⛩️',
+      'Hakone': '🗻',
+      'Tokyo': '🗼'
+    };
+
+    // Check if an activity's location matches a city
+    function activityInCity(activity, cityName) {
+      if (!activity.location) return false;
+      const loc = activity.location.toLowerCase();
+      const city = cityName.toLowerCase();
+
+      // Special handling for different cities
+      if (city === 'osaka') {
+        return loc.includes('osaka') || loc.includes('kansai') || loc.includes('kix') ||
+               loc.includes('dotonbori') || loc.includes('shinsekai') || loc.includes('umeda') ||
+               loc.includes('tempozan') || loc.includes('universal studios');
+      }
+      if (city === 'kyoto') {
+        return loc.includes('kyoto') || loc.includes('arashiyama') || loc.includes('gion') ||
+               loc.includes('fushimi') || loc.includes('kiyomizu') || loc.includes('bamboo') ||
+               loc.includes('philosopher') || loc.includes('ginkaku');
+      }
+      if (city === 'hakone') {
+        return loc.includes('hakone') || loc.includes('owakudani') || loc.includes('gora') ||
+               loc.includes('lake ashi') || loc.includes('gotemba') || loc.includes('mt. fuji') ||
+               loc.includes('fuji') || loc.includes('odawara');
+      }
+      if (city === 'tokyo') {
+        return loc.includes('tokyo') || loc.includes('shinjuku') || loc.includes('shibuya') ||
+               loc.includes('harajuku') || loc.includes('akihabara') || loc.includes('ginza') ||
+               loc.includes('odaiba') || loc.includes('roppongi') || loc.includes('tsukiji') ||
+               loc.includes('narita') || loc.includes('disneysea') || loc.includes('skytree') ||
+               loc.includes('meiji') || loc.includes('yoyogi') || loc.includes('takeshita') ||
+               loc.includes('golden gai') || loc.includes('kabukicho') || loc.includes('omoide');
+      }
+      return loc.includes(city);
+    }
+
+    // Get city data from TRIP_DATA - count activities by actual location
+    function getCityData() {
+      const cities = {};
+
+      // Initialize cities
+      TRIP_DATA.cities.forEach(cityName => {
+        cities[cityName] = {
+          name: cityName,
+          days: new Set(),
+          activities: [],
+          bookings: 0
+        };
+      });
+
+      // Group activities by their actual location
+      TRIP_DATA.days.forEach(day => {
+        day.activities.forEach(activity => {
+          TRIP_DATA.cities.forEach(cityName => {
+            if (activityInCity(activity, cityName)) {
+              cities[cityName].days.add(day.day);
+              cities[cityName].activities.push({
+                ...activity,
+                dayNum: day.day,
+                date: day.date
+              });
+            }
+          });
+        });
+      });
+
+      // Count bookings per city
+      TRIP_DATA.bookings.forEach(booking => {
+        if (cities[booking.city]) {
+          cities[booking.city].bookings++;
+        }
+      });
+
+      // Convert days Set to sorted array
+      Object.values(cities).forEach(city => {
+        city.days = Array.from(city.days).sort((a, b) => a - b);
+      });
+
+      // Return cities in trip order
+      return TRIP_DATA.cities.map(cityName => cities[cityName]).filter(c => c.activities.length > 0);
+    }
+
+    // Format day range
+    function formatDayRange(days) {
+      if (days.length === 0) return '';
+      if (days.length === 1) return `Day ${days[0]}`;
+
+      // Check if consecutive
+      let ranges = [];
+      let start = days[0];
+      let end = days[0];
+
+      for (let i = 1; i < days.length; i++) {
+        if (days[i] === end + 1) {
+          end = days[i];
+        } else {
+          ranges.push(start === end ? `${start}` : `${start}-${end}`);
+          start = days[i];
+          end = days[i];
+        }
+      }
+      ranges.push(start === end ? `${start}` : `${start}-${end}`);
+
+      return `Days ${ranges.join(', ')}`;
+    }
+
+    // Get activity icon
+    function getActivityIcon(type) {
+      const icons = {
+        flight: '✈️',
+        transport: '🚃',
+        stay: '🏨',
+        food: '🍜',
+        see: '👀',
+        other: '📌'
+      };
+      return icons[type] || '📌';
+    }
+
+    // Render city cards with expandable activities
+    function renderCities() {
+      const container = document.getElementById('cities-container');
+      const cityData = getCityData();
+
+      container.innerHTML = cityData.map((city, index) => {
+        const icon = cityIcons[city.name] || '📍';
+        const dayRange = formatDayRange(city.days);
+
+        // Group activities by day
+        const activitiesByDay = {};
+        city.activities.forEach(act => {
+          if (!activitiesByDay[act.dayNum]) {
+            activitiesByDay[act.dayNum] = [];
+          }
+          activitiesByDay[act.dayNum].push(act);
+        });
+
+        const activitiesHtml = Object.entries(activitiesByDay)
+          .sort(([a], [b]) => parseInt(a) - parseInt(b))
+          .map(([dayNum, acts]) => {
+            const dayData = TRIP_DATA.days.find(d => d.day === parseInt(dayNum));
+            const dateStr = dayData ? new Date(dayData.date + 'T00:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }) : '';
+
+            return `
+              <div class="city-day-group">
+                <div class="city-day-header">Day ${dayNum} • ${dateStr}</div>
+                ${acts.map(act => `
+                  <div class="city-activity-item">
+                    <span class="city-activity-icon">${getActivityIcon(act.type)}</span>
+                    <div class="city-activity-info">
+                      <div class="city-activity-title">${act.title}</div>
+                      ${act.time ? `<div class="city-activity-time">${act.time}</div>` : ''}
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            `;
+          }).join('');
+
+        return `
+          <div class="city-card" data-city="${city.name}">
+            <div class="city-card-header" onclick="toggleCity('${city.name}')">
+              <div class="city-card-left">
+                <span class="city-card-icon">${icon}</span>
+                <div>
+                  <div class="city-card-title">${city.name.toUpperCase()}</div>
+                  <div class="city-card-subtitle">${dayRange} • ${city.activities.length} activities • ${city.bookings} bookings</div>
+                </div>
+              </div>
+              <span class="city-card-expand" id="expand-${city.name}">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 9L12 15L18 9"/>
+                </svg>
+              </span>
+            </div>
+            <div class="city-activities-list" id="activities-${city.name}">
+              ${activitiesHtml}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Toggle city expansion
+    function toggleCity(cityName) {
+      const card = document.querySelector(`.city-card[data-city="${cityName}"]`);
+      const activitiesList = document.getElementById(`activities-${cityName}`);
+      const expandIcon = document.getElementById(`expand-${cityName}`);
+
+      card.classList.toggle('expanded');
+      expandIcon.classList.toggle('rotated');
+    }
+
+    // Scroll-hiding tab bar
+    const toggleTabs = document.getElementById('toggle-tabs');
+    const content = document.querySelector('.content');
+    let lastScrollTop = 0;
+
+    content.addEventListener('scroll', () => {
+      const scrollTop = content.scrollTop;
+      if (scrollTop > lastScrollTop && scrollTop > 50) {
+        toggleTabs.classList.add('tabs-hidden');
+      } else {
+        toggleTabs.classList.remove('tabs-hidden');
+      }
+      lastScrollTop = scrollTop;
+    });
+
+    // Initialize
+    renderCities();
+  </script>
 </body>
 </html>

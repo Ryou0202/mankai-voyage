@@ -1,7 +1,7 @@
 {
-  "name": "Japan Trip 2026",
-  "short_name": "Japan Trip",
-  "description": "Travel planner for Japan trip March 2026",
+  "name": "Mankai Voyage",
+  "short_name": "Mankai",
+  "description": "Japan travel companion - March 2026",
   "start_url": "/index.html",
   "display": "standalone",
   "background_color": "#EBE7DE",

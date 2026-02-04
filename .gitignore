@@ -4,6 +4,12 @@
 # Notes
 PROJECT-NOTES.md
 
+# Large files not needed for deployment
+*.pdf
+*.zip
+Icon/
+hotel-images/
+
 # Vercel
 .vercel
 

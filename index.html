@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Japan Trip">
-  <title>Japan Trip 2026</title>
+  <title>Mankai Voyage</title>
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="landing-page">
   <!-- Decorative Petals -->
   <div class="petal petal-1"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
   <div class="petal petal-2"><svg viewBox="0 0 24 24" fill="#F5C8CD"><path d="M12 21c-4.4 0-8-3.6-8-8 0-4.4 3.6-8 8-8 1.5 5 3 9 8 9 0 4-4 7-8 7z"/></svg></div>
@@ -26,9 +26,24 @@
   <div class="phone-frame">
     <!-- Header -->
     <div class="header">
-      <div class="header-title">JAPAN TRIP 2026</div>
-      <div class="header-subtitle">March 15-25 (10 days)</div>
-      <!-- TODO: Replace with full menu for Bookings, Notes, Settings -->
+      <div class="header-container">
+        <h1 class="trip-title">MANKAI <span class="trip-voyage">Voyage</span></h1>
+        <svg class="trip-icon" width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="24" stroke="#1A1A1A" stroke-width="0.5" opacity="0.2"/>
+          <g opacity="0.8">
+            <path d="M32 32C32 32 37 27 41 23C42 22 44 22 45 23C46 24 46 26 45 27L43 28L45 29C46 30 46 32 45 33C44 34 42 34 41 33C37 29 32 32 32 32Z" fill="#F5C8CD"/>
+            <path d="M32 32C32 32 37 37 41 41C42 42 42 44 41 45C40 46 38 46 37 45L36 43L35 45C34 46 32 46 31 45C30 44 30 42 31 41C35 37 32 32 32 32Z" fill="#F5C8CD"/>
+            <path d="M32 32C32 32 27 37 23 41C22 42 20 42 19 41C18 40 18 38 19 37L21 36L19 35C18 34 18 32 19 31C20 30 22 30 23 31C27 35 32 32 32 32Z" fill="#F5C8CD"/>
+            <path d="M32 32C32 32 27 27 23 23C22 22 22 20 23 19C24 18 26 18 27 19L28 21L29 19C30 18 32 18 33 19C34 20 34 22 33 23C29 27 32 32 32 32Z" fill="#F5C8CD"/>
+          </g>
+          <path d="M10 32L32 30.5V33.5L10 32Z" fill="#1A1A1A"/>
+          <path d="M54 32L32 30.5V33.5L54 32Z" fill="#1A1A1A"/>
+          <path d="M32 10L30.5 32H33.5L32 10Z" fill="#1A1A1A"/>
+          <path d="M32 54L30.5 32H33.5L32 54Z" fill="#1A1A1A"/>
+          <circle cx="32" cy="32" r="1.5" fill="#FFFFFF"/>
+          <circle cx="32" cy="32" r="0.8" fill="#1A1A1A"/>
+        </svg>
+      </div>
       <a href="settings.html" class="header-menu">
         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
           <circle cx="10" cy="4" r="2" fill="currentColor"/>
@@ -38,17 +53,17 @@
       </a>
     </div>
 
-    <!-- Toggle Tabs -->
-    <div class="toggle-tabs">
-      <a href="index.html" class="toggle-tab active">View by Day</a>
+    <!-- Toggle Tabs - Now with scroll-hide behavior -->
+    <div class="toggle-tabs" id="toggle-tabs">
+      <a href="days.html" class="toggle-tab">View by Day</a>
       <a href="city.html" class="toggle-tab">View by City</a>
     </div>
 
     <!-- Content -->
-    <div class="content">
-      <!-- Greeting Card -->
-      <div class="greeting-card">
-        <div class="greeting-text">Good Morning. The blossoms are in full bloom today.</div>
+    <div class="content" id="main-content">
+      <!-- Daily Quote Card -->
+      <div class="quote-card">
+        <div class="quote-text" id="quote-text">"In the cherry blossom's shade, there's no such thing as a stranger."</div>
       </div>
 
       <!-- Bento Row -->
@@ -56,8 +71,8 @@
         <!-- Now Activity Card -->
         <div class="now-card">
           <div class="now-label">NOW</div>
-          <div class="now-activity">Senso-ji Temple</div>
-          <div class="now-time">9:00 AM - 11:00 AM</div>
+          <div class="now-activity" id="now-activity">Loading...</div>
+          <div class="now-time" id="now-time">--</div>
         </div>
 
         <!-- Petal Fall Velocity Widget -->
@@ -73,115 +88,96 @@
         </div>
       </div>
 
-      <a href="day.html" class="day-card">
-        <div class="day-card-left">
-          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
-          <div>
-            <div class="day-card-title">Day 1 - Tokyo</div>
-            <div class="day-card-subtitle">Sat, March 15</div>
-          </div>
+      <!-- Toolbox -->
+      <div class="toolbox">
+        <div class="toolbox-header">
+          <span class="toolbox-title">Quick Tools</span>
         </div>
-        <span class="day-card-count">4 items</span>
-      </a>
+        <div class="toolbox-buttons">
+          <button class="toolbox-btn" id="tool-currency" data-active="false">
+            <span class="toolbox-icon">💱</span>
+            <span class="toolbox-label">Currency</span>
+          </button>
+          <button class="toolbox-btn" id="tool-maps" data-active="false">
+            <span class="toolbox-icon">🗺️</span>
+            <span class="toolbox-label">Maps</span>
+          </button>
+          <button class="toolbox-btn" id="tool-translate" data-active="false">
+            <span class="toolbox-icon">🇯🇵</span>
+            <span class="toolbox-label">Translate</span>
+          </button>
+        </div>
 
-      <a href="day.html" class="day-card">
-        <div class="day-card-left">
-          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
-          <div>
-            <div class="day-card-title">Day 2 - Tokyo</div>
-            <div class="day-card-subtitle">Sun, March 16</div>
+        <!-- Currency Panel -->
+        <div class="tool-panel" id="currency-panel">
+          <div class="currency-row">
+            <div class="currency-input-group">
+              <label class="currency-label">JPY</label>
+              <input type="number" id="jpy-input" class="currency-input" placeholder="1000" value="1000">
+            </div>
+            <button class="currency-swap" id="currency-swap" aria-label="Swap">⇄</button>
+            <div class="currency-input-group">
+              <label class="currency-label">HKD</label>
+              <input type="number" id="hkd-input" class="currency-input" placeholder="0" value="">
+            </div>
           </div>
+          <div class="currency-rate">1 JPY ≈ 0.052 HKD</div>
         </div>
-        <span class="day-card-count">5 items</span>
-      </a>
 
-      <a href="day.html" class="day-card">
-        <div class="day-card-left">
-          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
-          <div>
-            <div class="day-card-title">Day 3 - Tokyo</div>
-            <div class="day-card-subtitle">Mon, March 17</div>
+        <!-- Maps Panel -->
+        <div class="tool-panel" id="maps-panel">
+          <input type="text" id="maps-search" class="tool-input" placeholder="Search location in Japan...">
+          <div id="embedded-map" class="embedded-map"></div>
+          <div class="maps-buttons">
+            <button class="tool-action-btn secondary" id="maps-directions">Get Directions</button>
+            <button class="tool-action-btn" id="maps-open">Open Full Map</button>
           </div>
         </div>
-        <span class="day-card-count">4 items</span>
-      </a>
 
-      <a href="day.html" class="day-card">
-        <div class="day-card-left">
-          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
-          <div>
-            <div class="day-card-title">Day 4 - Kyoto</div>
-            <div class="day-card-subtitle">Tue, March 18</div>
+        <!-- Translate Panel -->
+        <div class="tool-panel" id="translate-panel">
+          <div class="translate-phrases">
+            <button class="phrase-btn" data-jp="ありがとうございます" data-en="Thank you">🙏 Thank you</button>
+            <button class="phrase-btn" data-jp="すみません" data-en="Excuse me">👋 Excuse me</button>
+            <button class="phrase-btn" data-jp="いくらですか" data-en="How much?">💴 How much?</button>
+            <button class="phrase-btn" data-jp="お会計お願いします" data-en="Check please">🧾 Check please</button>
+            <button class="phrase-btn" data-jp="英語を話せますか" data-en="Do you speak English?">🗣️ English?</button>
+            <button class="phrase-btn" data-jp="これをください" data-en="This one please">👆 This please</button>
+          </div>
+          <div class="translate-result" id="translate-result">
+            <div class="translate-jp" id="translate-jp">--</div>
+            <div class="translate-en" id="translate-en">Tap a phrase above</div>
           </div>
         </div>
-        <span class="day-card-count">5 items</span>
-      </a>
+      </div>
 
-      <a href="day.html" class="day-card">
-        <div class="day-card-left">
-          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
-          <div>
-            <div class="day-card-title">Day 5 - Kyoto</div>
-            <div class="day-card-subtitle">Wed, March 19</div>
+      <!-- Today's Journey Card (expandable) -->
+      <div class="today-section">
+        <div class="today-card" id="today-card">
+          <div class="today-card-header" id="today-card-header">
+            <div class="day-card-left">
+              <span class="day-card-icon">🌸</span>
+              <div>
+                <div class="day-card-title" id="today-title">Today's Journey</div>
+                <div class="day-card-subtitle" id="today-subtitle">Wed, March 18 • Osaka</div>
+              </div>
+            </div>
+            <div class="today-card-right">
+              <span class="day-card-count" id="today-count">0 activities</span>
+              <span class="expand-icon" id="expand-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 9L12 15L18 9"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+          <!-- Expandable Activities -->
+          <div class="today-activities" id="today-activities">
+            <!-- Activities will be populated by JavaScript -->
           </div>
         </div>
-        <span class="day-card-count">6 items</span>
-      </a>
+      </div>
 
-      <a href="day.html" class="day-card">
-        <div class="day-card-left">
-          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
-          <div>
-            <div class="day-card-title">Day 6 - Osaka</div>
-            <div class="day-card-subtitle">Thu, March 20</div>
-          </div>
-        </div>
-        <span class="day-card-count">4 items</span>
-      </a>
-
-      <a href="day.html" class="day-card">
-        <div class="day-card-left">
-          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
-          <div>
-            <div class="day-card-title">Day 7 - Osaka</div>
-            <div class="day-card-subtitle">Fri, March 21</div>
-          </div>
-        </div>
-        <span class="day-card-count">3 items</span>
-      </a>
-
-      <a href="day.html" class="day-card">
-        <div class="day-card-left">
-          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
-          <div>
-            <div class="day-card-title">Day 8 - Hakone</div>
-            <div class="day-card-subtitle">Sat, March 22</div>
-          </div>
-        </div>
-        <span class="day-card-count">4 items</span>
-      </a>
-
-      <a href="day.html" class="day-card">
-        <div class="day-card-left">
-          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
-          <div>
-            <div class="day-card-title">Day 9 - Hakone</div>
-            <div class="day-card-subtitle">Sun, March 23</div>
-          </div>
-        </div>
-        <span class="day-card-count">3 items</span>
-      </a>
-
-      <a href="day.html" class="day-card">
-        <div class="day-card-left">
-          <span class="day-card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3V6M18 3V6M4 5H20V20C20 21 19 22 18 22H6C5 22 4 21 4 20V5Z"/><path d="M4 9H20"/><path d="M12 13L13 16L16 17L13 18L12 21L11 18L8 17L11 16L12 13Z" fill="#F5C8CD" stroke="none"/></svg></span>
-          <div>
-            <div class="day-card-title">Day 10 - Tokyo → Home</div>
-            <div class="day-card-subtitle">Mon, March 24</div>
-          </div>
-        </div>
-        <span class="day-card-count">2 items</span>
-      </a>
     </div>
 
     <!-- Bottom Nav - 3 Items -->
@@ -226,8 +222,367 @@
     </nav>
   </div>
 
+  <!-- Load Trip Data -->
+  <script src="data.js"></script>
+
   <!-- Shared Weather Script -->
   <script src="weather.js"></script>
+
+  <!-- Google Maps API -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAT1pajSyNxnij0aRu-qf8_vyOM_kpEvCM&libraries=places" async defer></script>
+
+  <!-- Main Application Script -->
+  <script>
+    // Toolbox functionality
+    const toolButtons = document.querySelectorAll('.toolbox-btn');
+    const toolPanels = {
+      'tool-currency': document.getElementById('currency-panel'),
+      'tool-maps': document.getElementById('maps-panel'),
+      'tool-translate': document.getElementById('translate-panel')
+    };
+
+    toolButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const toolId = btn.id;
+        const isActive = btn.dataset.active === 'true';
+
+        // Close all panels first
+        toolButtons.forEach(b => b.dataset.active = 'false');
+        Object.values(toolPanels).forEach(p => p.style.display = 'none');
+
+        // Toggle clicked panel
+        if (!isActive) {
+          btn.dataset.active = 'true';
+          toolPanels[toolId].style.display = 'block';
+        }
+      });
+    });
+
+    // Currency Converter (JPY ↔ HKD)
+    const JPY_TO_HKD_RATE = 0.052;
+    const jpyInput = document.getElementById('jpy-input');
+    const hkdInput = document.getElementById('hkd-input');
+    const swapBtn = document.getElementById('currency-swap');
+
+    function convertJpyToHkd() {
+      const jpy = parseFloat(jpyInput.value) || 0;
+      hkdInput.value = (jpy * JPY_TO_HKD_RATE).toFixed(2);
+    }
+
+    function convertHkdToJpy() {
+      const hkd = parseFloat(hkdInput.value) || 0;
+      jpyInput.value = Math.round(hkd / JPY_TO_HKD_RATE);
+    }
+
+    jpyInput.addEventListener('input', convertJpyToHkd);
+    hkdInput.addEventListener('input', convertHkdToJpy);
+
+    swapBtn.addEventListener('click', () => {
+      const jpyVal = jpyInput.value;
+      const hkdVal = hkdInput.value;
+      jpyInput.value = hkdVal;
+      hkdInput.value = jpyVal;
+      convertJpyToHkd();
+    });
+
+    convertJpyToHkd();
+
+    // Google Maps - Embedded Map with Places Autocomplete
+    let map = null;
+    let marker = null;
+    let mapsAutocomplete = null;
+    let selectedPlace = null;
+
+    // Default center: Osaka (first city of trip)
+    const defaultCenter = { lat: 34.6937, lng: 135.5023 };
+
+    function initEmbeddedMap() {
+      if (typeof google === 'undefined' || !google.maps) {
+        console.log('Google Maps not loaded yet');
+        return;
+      }
+
+      const mapContainer = document.getElementById('embedded-map');
+
+      // Initialize map
+      map = new google.maps.Map(mapContainer, {
+        center: defaultCenter,
+        zoom: 12,
+        mapTypeControl: false,
+        streetViewControl: false,
+        fullscreenControl: false,
+        zoomControl: true,
+        styles: [
+          { featureType: 'poi', elementType: 'labels', stylers: [{ visibility: 'off' }] }
+        ]
+      });
+
+      // Initialize marker
+      marker = new google.maps.Marker({
+        map: map,
+        visible: false
+      });
+
+      // Initialize autocomplete
+      const input = document.getElementById('maps-search');
+      mapsAutocomplete = new google.maps.places.Autocomplete(input, {
+        componentRestrictions: { country: 'jp' },
+        fields: ['name', 'formatted_address', 'geometry', 'place_id']
+      });
+
+      // When place is selected
+      mapsAutocomplete.addListener('place_changed', () => {
+        selectedPlace = mapsAutocomplete.getPlace();
+
+        if (selectedPlace && selectedPlace.geometry) {
+          // Move map to selected place
+          map.setCenter(selectedPlace.geometry.location);
+          map.setZoom(15);
+
+          // Show marker
+          marker.setPosition(selectedPlace.geometry.location);
+          marker.setVisible(true);
+        }
+      });
+    }
+
+    // Initialize when Google Maps API is ready
+    function checkAndInitMap() {
+      if (typeof google !== 'undefined' && google.maps) {
+        initEmbeddedMap();
+      } else {
+        setTimeout(checkAndInitMap, 500);
+      }
+    }
+
+    window.addEventListener('load', () => {
+      setTimeout(checkAndInitMap, 500);
+    });
+
+    // Get Directions button
+    document.getElementById('maps-directions').addEventListener('click', () => {
+      if (selectedPlace && selectedPlace.geometry) {
+        const lat = selectedPlace.geometry.location.lat();
+        const lng = selectedPlace.geometry.location.lng();
+        window.open(`https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`, '_blank');
+      } else {
+        const query = document.getElementById('maps-search').value;
+        if (query) {
+          window.open(`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(query)}`, '_blank');
+        }
+      }
+    });
+
+    // Open Full Map button
+    document.getElementById('maps-open').addEventListener('click', () => {
+      if (selectedPlace && selectedPlace.geometry) {
+        const lat = selectedPlace.geometry.location.lat();
+        const lng = selectedPlace.geometry.location.lng();
+        window.open(`https://www.google.com/maps/search/?api=1&query=${lat},${lng}`, '_blank');
+      } else {
+        const query = document.getElementById('maps-search').value;
+        if (query) {
+          window.open(`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query + ' Japan')}`, '_blank');
+        } else {
+          window.open('https://www.google.com/maps/@34.6937,135.5023,12z', '_blank');
+        }
+      }
+    });
+
+    document.getElementById('maps-search').addEventListener('keypress', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+      }
+    });
+
+    // Translator phrases
+    document.querySelectorAll('.phrase-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.getElementById('translate-jp').textContent = btn.dataset.jp;
+        document.getElementById('translate-en').textContent = btn.dataset.en;
+      });
+    });
+
+    // Scroll-hiding tab bar
+    const toggleTabs = document.getElementById('toggle-tabs');
+    const mainContent = document.getElementById('main-content');
+    let lastScrollTop = 0;
+    let ticking = false;
+
+    mainContent.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          const scrollTop = mainContent.scrollTop;
+
+          if (scrollTop > lastScrollTop && scrollTop > 50) {
+            // Scrolling down - hide tabs
+            toggleTabs.classList.add('tabs-hidden');
+          } else {
+            // Scrolling up - show tabs
+            toggleTabs.classList.remove('tabs-hidden');
+          }
+
+          lastScrollTop = scrollTop;
+          ticking = false;
+        });
+        ticking = true;
+      }
+    });
+
+    // Daily quote based on current day of trip
+    function updateQuote() {
+      const dayData = getTodayDayData();
+      const dayNum = dayData ? dayData.day : 1;
+
+      const quote = TRIP_DATA.quotes.find(q => q.day === dayNum) || TRIP_DATA.quotes[0];
+
+      document.getElementById('quote-text').textContent = `"${quote.text}"`;
+    }
+    updateQuote();
+
+    // Get today's date and find matching day
+    function getTodayDayData() {
+      const today = new Date();
+      const todayStr = today.toISOString().split('T')[0];
+
+      // Check if today is within trip dates
+      const tripStart = new Date(TRIP_DATA.startDate);
+      const tripEnd = new Date(TRIP_DATA.endDate);
+
+      let dayData = TRIP_DATA.days.find(d => d.date === todayStr);
+
+      // If today is not within trip dates, show Day 1 as demo
+      if (!dayData) {
+        dayData = TRIP_DATA.days[0];
+      }
+
+      return dayData;
+    }
+
+    // Get activity icon based on type
+    function getActivityIcon(type) {
+      const icons = {
+        flight: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16L12 10L3 16V14L12 8L21 14V16Z"/><path d="M12 21V10" stroke-dasharray="2 2"/></svg>',
+        transport: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 11V19C4 20.1 4.9 21 6 21H18C19.1 21 20 20.1 20 19V11M4 11L5.5 5H18.5L20 11M4 11H20"/><circle cx="8" cy="16" r="1" fill="currentColor"/><circle cx="16" cy="16" r="1" fill="currentColor"/></svg>',
+        stay: '🏨',
+        food: '🍜',
+        see: '👀',
+        other: '📌'
+      };
+      return icons[type] || '📌';
+    }
+
+    // Format date for display
+    function formatDate(dateStr) {
+      const date = new Date(dateStr + 'T00:00:00');
+      const options = { weekday: 'short', month: 'short', day: 'numeric' };
+      return date.toLocaleDateString('en-US', options);
+    }
+
+    // Render today's card
+    function renderTodayCard() {
+      const dayData = getTodayDayData();
+      if (!dayData) return;
+
+      document.getElementById('today-title').textContent = "Today's Journey";
+      document.getElementById('today-subtitle').textContent = `${formatDate(dayData.date)} • ${dayData.city}`;
+      document.getElementById('today-count').textContent = `${dayData.activities.length} activities`;
+
+      // Update NOW card with current or next activity
+      updateNowCard(dayData);
+
+      // Render activities
+      const activitiesContainer = document.getElementById('today-activities');
+      activitiesContainer.innerHTML = dayData.activities.map(activity => {
+        const icon = getActivityIcon(activity.type);
+        const isHtml = icon.startsWith('<');
+        const timeDisplay = activity.time || '--:--';
+        const locationDisplay = activity.location ? `<p>${activity.location}</p>` : '';
+        const noteDisplay = activity.notes ? `<div class="card-note">${activity.notes}</div>` : '';
+
+        // Create navigation link if location exists
+        const navButton = activity.location ?
+          `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(activity.location)}"
+              target="_blank" class="icon-point navigate-point" aria-label="Navigate">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+              <path d="M12 2L19 21L12 17L5 21L12 2Z"/>
+            </svg>
+          </a>` : '';
+
+        return `
+          <div class="bento-itinerary-card" data-id="${activity.id}">
+            <div class="card-left">
+              <div class="time-hanko">
+                <span>${timeDisplay}</span>
+              </div>
+              <div class="transport-icon">
+                ${isHtml ? icon : `<span style="font-size: 22px;">${icon}</span>`}
+              </div>
+            </div>
+            <div class="card-center">
+              <h3>${activity.title}</h3>
+              ${locationDisplay}
+              ${noteDisplay}
+            </div>
+            <div class="action-stack">
+              ${navButton}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Update the NOW card
+    function updateNowCard(dayData) {
+      const nowActivity = document.getElementById('now-activity');
+      const nowTime = document.getElementById('now-time');
+
+      if (!dayData || !dayData.activities.length) {
+        nowActivity.textContent = 'No activities';
+        nowTime.textContent = '--';
+        return;
+      }
+
+      const now = new Date();
+      const currentHour = now.getHours();
+      const currentMinute = now.getMinutes();
+      const currentTimeMinutes = currentHour * 60 + currentMinute;
+
+      // Find current or next activity
+      let currentActivity = null;
+      let nextActivity = null;
+
+      for (const activity of dayData.activities) {
+        if (activity.time) {
+          const [h, m] = activity.time.split(':').map(Number);
+          const activityTimeMinutes = h * 60 + m;
+
+          if (activityTimeMinutes <= currentTimeMinutes) {
+            currentActivity = activity;
+          } else if (!nextActivity) {
+            nextActivity = activity;
+          }
+        }
+      }
+
+      const displayActivity = currentActivity || nextActivity || dayData.activities[0];
+      nowActivity.textContent = displayActivity.title;
+      nowTime.textContent = displayActivity.time || 'Flexible';
+    }
+
+    // Toggle today's card expansion
+    const todayCardHeader = document.getElementById('today-card-header');
+    const todayCard = document.getElementById('today-card');
+    const expandIcon = document.getElementById('expand-icon');
+
+    todayCardHeader.addEventListener('click', () => {
+      todayCard.classList.toggle('expanded');
+      expandIcon.classList.toggle('rotated');
+    });
+
+    // Initialize
+    renderTodayCard();
+  </script>
 
   <!-- Service Worker Registration -->
   <script>
